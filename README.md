@@ -12,22 +12,18 @@
 
 <h3 align="center">Based in Thailand | from Myanmar</h3>
 <p align="center">
-  Software Engineer | Technical Content Writer
+  Software Engineer | AI & ML Researcher
 </p>
 
 <br>
 
 ## About Me
 
-I am currently a Computer Science student at **Assumption University** of Thailand. I love building software and writing about technology. 
+I'm currently an M.Sc. Computer Science student at Chulalongkorn University. I'm also an alum of Assumption University of Thailand, and I love building software and writing about technology.
 
-Right now, my main focus is **Machine Learning and Data Analytics**. I am working on various AI and Machine Learning projects to understand how they work in the real world. To keep my coding skills sharp, I also do **UI/UX design and frontend web developement** using mostly React and Figma.
+Right now, my main focus is Machine Learning and Artificial Intelligence Research. I'm working on various AI and Machine Learning projects to understand how they can be applied to real-world use cases. I'm also passionate about UI/UX design and frontend web development, mostly using React and Figma.
 
-I am also learning:
-- **App Development** and **Computer Vision** to expand my skillset.
-- Putting more effort into **UX programs** because I enjoy making things look good and easy to use.
-
-I am always open to chatting about tech or helping out with things I know. Feel free to reach out!
+I'm always open to chatting about tech or helping out with things I know. Feel free to reach out!
 
 <br>
 
